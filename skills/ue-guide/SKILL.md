@@ -6,18 +6,18 @@ description: >
   smart-pointer, UPROPERTY, UFUNCTION, GameplayTag, timer, subsystem,
   component, lifecycle, constructor, asset reference, DataTable, logging,
   enum, container, string types.
-  For coding standards (naming, formatting, error handling, RAII), use /coding-standards.
-  Use /ue-guide <topic> to look up a specific topic.
+  For coding standards (naming, formatting, error handling, RAII), use /unreal-cpp:coding-standards.
+  Use /unreal-cpp:ue-guide <topic> to look up a specific topic.
 ---
 
 # UE C++ Pattern Guide
 
-Reference for Unreal Engine C++ API patterns and usage. For coding standards, use `/coding-standards`.
+Reference for Unreal Engine C++ API patterns and usage. For coding standards, use `/unreal-cpp:coding-standards`.
 
 ## Usage
 
-`/ue-guide <topic>` — look up a specific topic with rules and project source examples.
-`/ue-guide` — show available topics.
+`/unreal-cpp:ue-guide <topic>` — look up a specific topic with rules and project source examples.
+`/unreal-cpp:ue-guide` — show available topics.
 
 ## Topics
 
@@ -53,10 +53,10 @@ If `$ARGUMENTS` is empty, display this topic list and stop:
   logging      - UE_LOG, custom log categories
 
 == See Also ==
-  /coding-standards naming    - Naming conventions
-  /coding-standards format    - Formatting rules
-  /coding-standards error     - Error handling (check/ensure/verify)
-  /coding-standards resource  - RAII, smart pointers
+  /unreal-cpp:coding-standards naming    - Naming conventions
+  /unreal-cpp:coding-standards format    - Formatting rules
+  /unreal-cpp:coding-standards error     - Error handling (check/ensure/verify)
+  /unreal-cpp:coding-standards resource  - RAII, smart pointers
 ```
 
 ## Execution
@@ -67,7 +67,7 @@ When `$ARGUMENTS` is provided:
 
 Map aliases: `delegates`→`delegate`, `smartpointer`/`shared-ptr`→`smart-pointer`, `log`→`logging`, `property`→`uproperty`, `function`→`ufunction`, `abstract`/`purevirtual`/`pure_virtual`→`pure-virtual`, `notify`/`animnotify`/`notifystate`/`montage`→`anim-notify`
 
-Redirect to `/coding-standards`: `naming`/`name`, `format`/`brace`/`style`, `error`/`check`/`ensure`, `resource`/`raii`
+Redirect to `/unreal-cpp:coding-standards`: `naming`/`name`, `format`/`brace`/`style`, `error`/`check`/`ensure`, `resource`/`raii`
 
 ### 2. Load reference
 
@@ -127,6 +127,6 @@ Use Grep to find real usage in the current project's `Source/` directory. Show 2
 - [Common mistakes for this topic]
 
 ### Related
-- <related-topic-1> (`/ue-guide topic1`)
-- <related-topic-2> (`/ue-guide topic2`)
+- <related-topic-1> (`/unreal-cpp:ue-guide topic1`)
+- <related-topic-2> (`/unreal-cpp:ue-guide topic2`)
 ```

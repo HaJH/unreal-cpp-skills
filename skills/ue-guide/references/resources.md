@@ -1,6 +1,6 @@
 # Resources: Asset Ref, DataTable, Logging, String
 
-> **Error Handling & RAII** → Moved to `/coding-standards`. Use `/coding-standards error` or `/coding-standards resource`.
+> **Error Handling & RAII** → Moved to `/unreal-cpp:coding-standards`. Use `/unreal-cpp:coding-standards error` or `/unreal-cpp:coding-standards resource`.
 
 ## Asset References
 

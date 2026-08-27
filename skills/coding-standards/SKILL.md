@@ -5,7 +5,7 @@ description: >
   or reviewing C++ code in UE projects. Covers naming conventions, formatting,
   class design, functions, resource management, error handling, const/expressions,
   performance, concurrency, and UE-specific patterns.
-  Use /coding-standards <topic> to look up a specific topic.
+  Use /unreal-cpp:coding-standards <topic> to look up a specific topic.
 ---
 
 # C++ / UE Coding Standards
@@ -14,8 +14,8 @@ Universal coding standards for Unreal Engine C++ projects. Project-specific rule
 
 ## Usage
 
-`/coding-standards <topic>` — look up a specific topic.
-`/coding-standards` — show available topics.
+`/unreal-cpp:coding-standards <topic>` — look up a specific topic.
+`/unreal-cpp:coding-standards` — show available topics.
 
 ## Topics
 
