@@ -1,0 +1,10 @@
+{
+  "name": "unreal-cpp",
+  "description": "Unreal Engine C++ reference skills: coding standards (C++ core + UE conventions) and UE API pattern guide.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Jeonghyeon Ha"
+  },
+  "homepage": "https://github.com/HaJH/unreal-cpp-skills",
+  "repository": "https://github.com/HaJH/unreal-cpp-skills"
+}
